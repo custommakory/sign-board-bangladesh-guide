@@ -1,0 +1,20 @@
+
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#222;background:#fdfcf8;line-height:1.75}
+.masthead{border-bottom:4px double #111;padding:22px 20px;text-align:center}
+.masthead img{height:52px}.masthead .brand{font-size:28px;letter-spacing:1px;color:#111}
+.byline{color:#666;font-style:italic;font-size:14px}
+nav.ghnav{border-top:1px solid #111;border-bottom:1px solid #111;padding:9px 20px;text-align:center;background:#FFCC00}
+nav.ghnav a{color:#111;text-decoration:none;margin:0 12px;font-family:Arial,sans-serif;font-size:14px;font-weight:bold}
+.col{max-width:760px;margin:0 auto;padding:30px 20px}
+h1{font-size:32px;line-height:1.3}h2{font-size:24px;margin-top:36px;border-bottom:2px solid #FFCC00;padding-bottom:5px}
+.toc{background:#fff;border:1px solid #d8d2c0;padding:16px 20px;margin:20px 0;font-size:15px}
+.shortans{background:#fff8d6;border-left:5px solid #FFCC00;padding:14px 18px;margin:20px 0}
+figure{margin:24px 0}figure img{width:100%;height:auto}figcaption{font-size:13px;color:#555;font-style:italic;margin-top:6px}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:15px}th,td{border:1px solid #bbb;padding:8px;text-align:left}th{background:#FFCC00;color:#111}
+.ednote{background:#f3efe2;padding:14px 18px;font-size:15px;margin:22px 0}
+.nap{border:1px solid #111;padding:16px;margin:26px 0;background:#fff}
+.extlinks{font-size:14px;background:#f3efe2;padding:12px}
+footer{border-top:4px double #111;margin-top:44px;padding:24px 20px;text-align:center;color:#444;font-size:14px}
+footer a{color:#111}
+.mapwrap{margin:20px 0}
+@media(max-width:640px){h1{font-size:25px}}

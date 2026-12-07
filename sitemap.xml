@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Placeholder domain: replace with the live domain at deployment. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://cm-signboard-guide.github.io/index.html</loc></url>
+  <url><loc>https://cm-signboard-guide.github.io/about.html</loc></url>
+  <url><loc>https://cm-signboard-guide.github.io/guide.html</loc></url>
+  <url><loc>https://cm-signboard-guide.github.io/buying-guide.html</loc></url>
+  <url><loc>https://cm-signboard-guide.github.io/cost-explainer.html</loc></url>
+  <url><loc>https://cm-signboard-guide.github.io/materials.html</loc></url>
+  <url><loc>https://cm-signboard-guide.github.io/comparison.html</loc></url>
+  <url><loc>https://cm-signboard-guide.github.io/care.html</loc></url>
+  <url><loc>https://cm-signboard-guide.github.io/mistakes.html</loc></url>
+  <url><loc>https://cm-signboard-guide.github.io/contact.html</loc></url>
+</urlset>

@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://cm-signboard-guide.github.io/sitemap.xml
+Sitemap: https://custommakory.github.io/sign-board-bangladesh-guide/sitemap.xml
